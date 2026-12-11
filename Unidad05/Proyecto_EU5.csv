@@ -1,10 +1,11 @@
-Muestra  Aditivo               Resistencia (ml)  Costo $
-1        Sin Aditivo           190 ml            $0
-2        Sin Aditivo           150 ml            $0
-3        Sin Aditivo           200 ml            $0
-4        Maicena               310 ml            $19
-5        Maicena               270 ml            $19
-6        Maicena               250 ml            $19
-7        Pegamento blanco      230 ml            $11
-8        Pegamento blanco      240 ml            $11
-9        Pegamento blanco      280 ml            $11
+Muestra,Aditivo,Resistencia,Costo
+1,Sin Aditivo,190,0
+2,Sin Aditivo,150,0
+3,Sin Aditivo,200,0
+4,Maicena,310,19
+5,Maicena,270,19
+6,Maicena,250,19
+7,Pegamento blanco,230,11
+8,Pegamento blanco,240,11
+9,Pegamento blanco,280,11
+
